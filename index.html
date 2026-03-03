@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Ziva Lab z.s. - Rejuvenation Biotechnology</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Custom scrollbar */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        ::selection {
+            background-color: #99f6e4; /* teal-200 */
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-800 font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <i data-lucide="flask-conical" class="h-8 w-8 text-teal-600"></i>
+                    <span class="text-xl font-bold tracking-tight text-slate-900">Ziva Lab</span>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="nav-link text-slate-600 hover:text-teal-600 transition-colors text-sm font-medium uppercase tracking-wide" data-key="nav.about"></a>
+                    <a href="#projects" class="nav-link text-teal-600 hover:text-teal-800 transition-colors text-sm font-bold uppercase tracking-wide flex items-center gap-1">
+                        <i data-lucide="microscope" class="w-3.5 h-3.5"></i>
+                        <span data-key="nav.projects"></span>
+                    </a>
+                    <a href="#methodology" class="nav-link text-slate-600 hover:text-teal-600 transition-colors text-sm font-medium uppercase tracking-wide" data-key="nav.methodology"></a>
+                    <a href="#contact" class="nav-link text-slate-600 hover:text-teal-600 transition-colors text-sm font-medium uppercase tracking-wide" data-key="nav.contact"></a>
+                    <button id="lang-toggle-desktop" class="flex items-center px-3 py-1 rounded-full border border-slate-300 hover:border-teal-500 transition-colors text-xs font-bold uppercase">
+                        EN
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center gap-4">
+                    <button id="lang-toggle-mobile" class="text-xs font-bold text-teal-700 border border-teal-200 px-2 py-1 rounded uppercase">
+                        EN
+                    </button>
+                    <button id="mobile-menu-btn" class="text-slate-600 hover:text-slate-900">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 text-slate-600 hover:text-teal-600 font-medium" data-key="nav.about"></a>
+                <a href="#projects" class="block px-3 py-2 text-teal-600 font-bold" data-key="nav.projects"></a>
+                <a href="#methodology" class="block px-3 py-2 text-slate-600 hover:text-teal-600 font-medium" data-key="nav.methodology"></a>
+                <a href="#contact" class="block px-3 py-2 text-slate-600 hover:text-teal-600 font-medium" data-key="nav.contact"></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-white">
+        <div class="absolute inset-0 z-0 opacity-5">
+           <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <pattern id="smallGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+                <path d="M 10 0 L 0 0 0 10" fill="none" stroke="black" stroke-width="0.5"/>
+              </pattern>
+              <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+                <rect width="100" height="100" fill="url(#smallGrid)"/>
+                <path d="M 100 0 L 0 0 0 100" fill="none" stroke="black" stroke-width="1"/>
+              </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+          </svg>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center px-3 py-1 rounded-full bg-teal-50 border border-teal-100 text-teal-800 text-xs font-semibold uppercase tracking-wider mb-6" data-key="stats.fieldValue">
+                <!-- Injected via JS -->
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 tracking-tight mb-6 font-serif" data-key="hero.title">
+                Molecular Biology of Aging
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-slate-600 font-light leading-relaxed" data-key="hero.subtitle">
+                <!-- Injected via JS -->
+            </p>
+            <div class="mt-10 flex justify-center gap-4 flex-wrap">
+                <a href="#projects" class="inline-flex items-center px-8 py-3 border border-transparent text-sm font-medium rounded-sm shadow-sm text-white bg-teal-700 hover:bg-teal-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-teal-500 transition-all uppercase tracking-widest gap-2">
+                    <i data-lucide="microscope" class="w-4 h-4"></i>
+                    <span data-key="nav.projects">Projects</span>
+                </a>
+                <a href="#about" class="inline-flex items-center px-8 py-3 border border-slate-300 text-sm font-medium rounded-sm shadow-sm text-slate-700 bg-white hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-slate-500 transition-all uppercase tracking-widest" data-key="hero.cta">
+                    Research Mandate
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+                <div class="lg:col-span-7">
+                    <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-6 font-serif" data-key="about.title">Research Focus</h2>
+                    <p class="text-lg text-slate-700 leading-relaxed text-justify font-light" data-key="about.description">
+                        Description...
+                    </p>
+                    
+                    <div class="mt-10 pt-10 border-t border-slate-200 grid grid-cols-2 gap-8">
+                        <div>
+                            <div class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1" data-key="stats.type">Status</div>
+                            <div class="text-lg font-medium text-slate-800" data-key="stats.typeValue">Non-profit</div>
+                        </div>
+                        <div>
+                            <div class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1" data-key="stats.field">Field</div>
+                            <div class="text-lg font-medium text-slate-800" data-key="stats.fieldValue">Rejuvenation Biotechnology</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 lg:mt-0 lg:col-span-5 relative">
+                   <div class="relative aspect-square bg-white rounded-lg border border-slate-200 shadow-sm p-8 flex items-center justify-center overflow-hidden">
+                      <div class="absolute inset-0 bg-gradient-to-br from-teal-50 to-slate-100 opacity-50"></div>
+                      <div class="relative z-10 grid grid-cols-2 gap-4 opacity-80">
+                        <i data-lucide="activity" class="w-16 h-16 text-teal-800" stroke-width="1"></i>
+                        <i data-lucide="dna" class="w-16 h-16 text-slate-600" stroke-width="1"></i>
+                        <i data-lucide="microscope" class="w-16 h-16 text-slate-600" stroke-width="1"></i>
+                        <i data-lucide="layers" class="w-16 h-16 text-teal-800" stroke-width="1"></i>
+                      </div>
+                   </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-teal-900 relative overflow-hidden text-slate-100">
+        <div class="absolute top-0 right-0 p-12 opacity-10">
+             <i data-lucide="flask-conical" class="w-64 h-64"></i>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-800 text-teal-200 text-xs font-bold uppercase tracking-wider mb-4 border border-teal-700">
+                    <i data-lucide="folder-open" class="w-3 h-3"></i> <span data-key="projects.tag">Portfolio</span>
+                </div>
+                <h2 class="text-3xl md:text-4xl font-bold font-serif mb-4 text-white" data-key="projects.title">Research & Education</h2>
+                <p class="text-teal-100 text-lg max-w-2xl mx-auto font-light" data-key="projects.subtitle">
+                    An overview of our current experiments and educational models.
+                </p>
+            </div>
+
+            <!-- Science Projects -->
+            <div class="mb-16">
+                <div class="flex items-center gap-4 mb-8 border-b border-teal-700 pb-4">
+                    <i data-lucide="atom" class="w-6 h-6 text-teal-300"></i>
+                    <h3 class="text-2xl font-bold font-serif text-white" data-key="projects.scienceTitle">Science Projects</h3>
+                </div>
+                <div id="science-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Science items injected here -->
+                </div>
+            </div>
+
+            <!-- Educational Projects -->
+            <div>
+                <div class="flex items-center gap-4 mb-8 border-b border-teal-700 pb-4">
+                    <i data-lucide="graduation-cap" class="w-6 h-6 text-teal-300"></i>
+                    <h3 class="text-2xl font-bold font-serif text-white" data-key="projects.eduTitle">Educational Projects</h3>
+                </div>
+                <div id="edu-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                     <!-- Edu items injected here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section id="methodology" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl font-bold text-slate-900 font-serif" data-key="methodology.title">Methodology</h2>
+                <p class="mt-4 text-lg text-slate-500 font-light" data-key="methodology.subtitle">Our pillars:</p>
+            </div>
+
+            <!-- Grid container populated by JS -->
+            <div id="methodology-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Items injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-start">
+                <div>
+                    <h2 class="text-2xl font-bold mb-8 font-serif border-b border-slate-700 pb-4" data-key="contact.title">Contact</h2>
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-teal-500 mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1" data-key="contact.addressLabel">Headquarters</h3>
+                                <p class="text-lg font-light tracking-wide" data-key="contact.address">Address...</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i data-lucide="mail" class="w-5 h-5 text-teal-500 mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1" data-key="contact.emailLabel">Email</h3>
+                                <a id="contact-email" href="mailto:zivalab@riseup.net" class="text-lg font-light tracking-wide hover:text-teal-400 transition-colors font-mono">
+                                    zivalab@riseup.net
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <i data-lucide="file-text" class="w-5 h-5 text-teal-500 mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1" data-key="contact.detailsLabel">Details</h3>
+                                <p class="text-sm font-light text-slate-300 tracking-wide leading-relaxed" data-key="contact.details">Details...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Inquiry Form -->
+                <div class="bg-slate-800/50 p-8 rounded-sm border border-slate-700 backdrop-blur-sm">
+                   <form class="space-y-5" onsubmit="event.preventDefault(); const email = this.querySelector('input[type=email]').value; const inquiry = this.querySelector('textarea').value; window.location.href = `mailto:zivalab@riseup.net?subject=Inquiry from ${encodeURIComponent(email)}&body=${encodeURIComponent(inquiry)}`;">
+                      <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Email</label>
+                        <input type="email" class="w-full px-4 py-3 bg-slate-900 border border-slate-600 text-white focus:ring-1 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all font-mono text-sm" />
+                      </div>
+                      <div>
+                        <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2" data-key="contact.inquiryLabel">Inquiry</label>
+                        <textarea rows="4" class="w-full px-4 py-3 bg-slate-900 border border-slate-600 text-white focus:ring-1 focus:ring-teal-500 focus:border-teal-500 outline-none transition-all font-mono text-sm"></textarea>
+                      </div>
+                      <button class="w-full py-4 px-6 bg-teal-700 hover:bg-teal-600 text-white text-xs font-bold uppercase tracking-widest transition-colors" data-key="contact.submit">
+                        Submit
+                      </button>
+                   </form>
+                </div>
+            </div>
+            
+            <div class="mt-20 pt-8 border-t border-slate-800 text-center text-slate-500 text-xs uppercase tracking-widest" data-key="contact.footer">
+                Footer
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Modal -->
+    <div id="image-modal" class="fixed inset-0 z-[100] bg-black/95 hidden items-center justify-center opacity-0 transition-opacity duration-300 p-4">
+        <button id="close-modal-btn" class="absolute top-6 right-6 text-slate-400 hover:text-teal-400 focus:outline-none z-[110] transition-colors">
+            <i data-lucide="x" class="w-10 h-10"></i>
+        </button>
+        <div class="relative max-w-6xl w-full max-h-[90vh] flex flex-col items-center justify-center">
+            <img id="modal-image" src="" alt="" class="max-w-full max-h-[85vh] object-contain rounded-sm shadow-2xl">
+            <p id="modal-caption" class="text-slate-200 mt-6 text-center font-serif text-xl tracking-wide"></p>
+        </div>
+    </div>
+
+    <script>
+        // --- Content Data ---
+        const currentYear = new Date().getFullYear();
+        
+        const content = {
+            cs: {
+                nav: {
+                    about: "O institutu",
+                    projects: "Projekty",
+                    methodology: "Metodologie",
+                    contact: "Kontakt",
+                },
+                hero: {
+                    title: "Ziva Lab z.s.",
+                    subtitle: "Jsme skupina nezávislých výzkumníků zkoumajících mechanismy senescence s cílem objasnit cesty k dlouhověkosti.",
+                    cta: "Výzkumné zaměření",
+                },
+                about: {
+                    title: "Výzkumné zaměření",
+                    description: "Ziva Lab z.s. se zaměřuje na biologii stárnutí. Studujeme fundamentální mechanismy stárnutí na celulární a molekulární úrovni. Naším primárním cílem je identifikovat biologické dráhy, jejichž ovlivněním můžeme prodloužit lidský život ve zdraví (healthspan). Náš výzkum propojuje experimentální biologii a mikrobiologii.",
+                },
+                projects: {
+                    tag: "Portfolio",
+                    title: "Výzkum a vzdělávání",
+                    subtitle: "Přehled našich aktuálních experimentů a edukačních modelů.",
+                    scienceTitle: "Vědecké projekty",
+                    eduTitle: "Vzdělávací projekty",
+                    scienceItems: [
+                        {
+                            img: "image_3d7fa6.jpg",
+                            title: "Léčivé germplazma (CEA)",
+                            desc: "Léčivé germplazma je udržováno v bezpůdním kultivačním systému s využitím substrátu z minerální vaty pod spektrálně laděným umělým osvětlením. Sestava představuje modul řízeného zemědělství (CEA) navržený pro standardizovanou produkci rostlinných farmaceutik (PMP)."
+                        },
+                        {
+                            img: "image_3d8007.jpg",
+                            title: "Extrakce Bacopa Monnieri",
+                            desc: "Alikvotní část vodného extraktu <em>Bacopa monnieri</em> vykazující charakteristické povrchově aktivní vlastnosti. Stabilní pěna (supernatant) indikuje přítomnost triterpenoidních saponinů (bakosidů) v důsledku snížení povrchového napětí vodného média. Přetrvávání pěny po definované době usazování slouží jako předběžný semikvantitativní ukazatel výtěžku aktivní farmaceutické složky (API)."
+                        },
+                        {
+                            img: "image_3d834c.jpg",
+                            title: "Modifikovaný komenzál",
+                            desc: "Vytvoření fluorescenčního rekombinantního komenzálu bylo dosaženo inzercí reportérového genu pro zelený fluorescenční protein (GFP) pomocí metody CRISPR. Této modifikaci předcházela atenuace divokého izolátu <em>E. coli</em> cestou adaptivní laboratorní evoluce. Výsledný kmen je charakterizován ve statickém <em>in vitro</em> modelu."
+                        },
+                        {
+                            img: "image_3d83c8.jpg",
+                            title: "Prototyp spektrofotometru",
+                            desc: "Plně sestavený prototyp spektrofotometru integrující detektorové pole s mikrokontrolérovou jednotkou pro zpracování signálu. Sestava zahrnuje kabeláž pro excitační zdroj a rozhraní pro sběr dat. Zobrazená nestíněná konfigurace představuje fázi laboratorního ověřování před konečným zapouzdřením a kalibrací temného proudu."
+                        }
+                    ],
+                    eduItems: [
+                        {
+                            img: "image_3d8ae5.jpg",
+                            title: "Sterilizační protokol",
+                            desc: "Tlaková komora naplněná laboratorními nástroji a spotřebním materiálem připraveným pro sterilizační cyklus. Předměty jsou uzavřeny v samolepicích sterilizačních sáčcích (zajišťujících mikrobiální bariéru) a hliníkové fólii. Konfigurace imituje provoz vertikálního autoklávu s cílovým teplotním rozmezím 115 °C až 121 °C pro denaturaci mikrobiálních proteinů."
+                        },
+                        {
+                            img: "image_3d8eeb.jpg",
+                            title: "Scintilační detektor",
+                            desc: "Pohled do vnitřku detekční komory zobrazuje diskrétní krystal CaMoO₄:Eu³⁺ pod UV excitací. Pozorovaná luminiscence (viditelná záře) ověřuje účinnost procesu down-konverze fotonů. Tato konfigurace simuluje funkci vysokoenergetických částicových detektorů používaných v jaderné fyzice."
+                        },
+                        {
+                            img: "image_3d8f28.jpg",
+                            title: "Soxhletova extrakce",
+                            desc: "Exhaustivní extrakce fenolických glykosidů, konkrétně salicinu, z lignocelulózové kůry vrby (<em>Salix</em> spp.) byla provedena kontinuální extrakcí tuhá látka-kapalina v Soxhletově aparátu. Výsledná koncentrovaná micela, ztmavlá akumulací tříslovin, slouží jako prekurzor pro následnou hydrolytickou konverzi na kyselinu salicylovou."
+                        },
+                        {
+                            img: "image_3de91f.jpg",
+                            title: "Fluorescence chlorofylu",
+                            desc: "Radiativní rozpad izolovaných fotosyntetických pigmentů byl demonstrován ultrafialovou excitací surového extraktu chlorofylu. Excitované elektrony v singletovém stavu uvnitř porfyrinových kruhů podléhají radiativní relaxaci, což vede k charakteristické červené fluorescenci (λem ≈ 670 nm), projevující se jako významný Stokesův posun od dopadajícího UV záření (λex ≈ 395 nm)."
+                        }
+                    ]
+                },
+                methodology: {
+                    title: "Metodologie",
+                    subtitle: "Naše vědecká činnost stojí na těchto pilířích:",
+                    items: [
+                        { icon: "microscope", title: "Experimentální biologie", desc: "Analyzujeme biologické modely, abychom pochopili, jak a proč dochází k degradaci buněčných funkcí v čase." },
+                        { icon: "activity", title: "Mikrobiologie stárnutí", desc: "Zkoumáme, jak mikrobiom a jeho metabolity ovlivňují hostitelský organismus a proces jeho stárnutí." },
+                        { icon: "layers", title: "Translační výzkum", desc: "Aplikujeme poznatky základního výzkumu při návrhu nových intervencí pro zpomalení stárnutí." },
+                        { icon: "book-open", title: "Disseminace výsledků", desc: "Prezentujeme naše data na odborných konferencích a publikujeme v recenzovaných časopisech." }
+                    ]
+                },
+                stats: {
+                    field: "Obor",
+                    fieldValue: "Rejuvenační biotechnologie",
+                    type: "Status",
+                    typeValue: "Zapsaný spolek"
+                },
+                contact: {
+                    title: "Kontakt",
+                    addressLabel: "Sídlo:",
+                    address: "Hradec Králové",
+                    emailLabel: "Email:",
+                    detailsLabel: "Rejstříkové údaje:",
+                    details: "IČO: 24566608, Spolek vedený u Krajského soudu v Hradci Králové v oddílu L, vložce číslo 15480",
+                    inquiryLabel: "Předmět výzkumu / Dotaz",
+                    submit: "Odeslat dotaz",
+                    footer: `© ${currentYear} Ziva Lab z.s. Všechna práva vyhrazena.`
+                }
+            },
+            en: {
+                nav: {
+                    about: "About Institute",
+                    projects: "Projects",
+                    methodology: "Methodology",
+                    contact: "Contact",
+                },
+                hero: {
+                    title: "Ziva Lab z.s.",
+                    subtitle: "We are a group of independent researchers investigating mechanisms of senescence to elucidate pathways to longevity.",
+                    cta: "Research Mandate",
+                },
+                about: {
+                    title: "Research Focus",
+                    description: "Ziva Lab z.s. focuses on the biology of aging. We study fundamental aging mechanisms at cellular and molecular levels. Our primary goal is to identify biological pathways that can be modulated to extend healthspan. Our research integrates experimental biology and microbiology.",
+                },
+                projects: {
+                    tag: "Portfolio",
+                    title: "Research & Education",
+                    subtitle: "An overview of our current experiments and educational models.",
+                    scienceTitle: "Science Projects",
+                    eduTitle: "Educational Projects",
+                    scienceItems: [
+                        {
+                            img: "image_3d7fa6.jpg",
+                            title: "Medicinal Germplasm (CEA)",
+                            desc: "The medicinal germplasm is maintained in a soilless culture system utilizing mineral wool substrate under spectrally tuned artificial lighting. The setup represents a Controlled Environment Agriculture (CEA) module designed for the standardized production of plant-made pharmaceuticals (PMPs)."
+                        },
+                        {
+                            img: "image_3d8007.jpg",
+                            title: "Bacopa Monnieri Extraction",
+                            desc: "An aliquot of aqueous <em>Bacopa monnieri</em> extract demonstrating characteristic surface-active properties. The stable foam head (supernatant) is indicative of the presence of triterpenoid saponins (bacosides), resulting from the reduction of surface tension in the aqueous medium. The persistence of the froth serves as a preliminary semi-quantitative index of the active pharmaceutical ingredient (API) yield."
+                        },
+                        {
+                            img: "image_3d834c.jpg",
+                            title: "Engineered Commensal",
+                            desc: "The generation of a fluorescent recombinant commensal was achieved via the CRISPR-mediated insertion of a Green Fluorescent Protein (GFP) reporter gene. This modification followed the attenuation of a wild-type <em>E. coli</em> isolate through adaptive laboratory evolution. The resulting engineered strain is characterized herein using a static <em>in vitro</em> model."
+                        },
+                        {
+                            img: "image_3d83c8.jpg",
+                            title: "Spectrophotometric Prototype",
+                            desc: "The fully assembled spectrophotometric prototype featuring the integration of the detector array with a microcontroller unit for signal processing. The setup includes the wiring harness for the excitation source and the data acquisition interface. The unshielded configuration shown represents the bench-level validation phase prior to final enclosure and dark-current calibration."
+                        }
+                    ],
+                    eduItems: [
+                        {
+                            img: "image_3d8ae5.jpg",
+                            title: "Sterilization Protocol",
+                            desc: "The pressure vessel chamber is shown loaded with laboratory instruments and consumables prepared for the sterilization cycle. Items are encapsulated in self-sealing sterilization pouches (providing a microbial barrier) and aluminum foil. This configuration mimics the operation of a vertical autoclave, targeting a temperature range of 115 °C to 121 °C to denature microbial proteins."
+                        },
+                        {
+                            img: "image_3d8eeb.jpg",
+                            title: "Scintillation Detector",
+                            desc: "The internal view of the detection chamber shows a discrete CaMoO₄:Eu³⁺ crystal sample under UV excitation. The observed luminescence (visible glow) validates the efficiency of the photon down-conversion process. This configuration simulates the operation of high-energy particle detectors used in nuclear physics."
+                        },
+                        {
+                            img: "image_3d8f28.jpg",
+                            title: "Soxhlet Extraction",
+                            desc: "The exhaustive extraction of phenolic glycosides, specifically salicin, from the lignocellulosic matrix of <em>Salix</em> spp. (willow) bark was achieved via a continuous solid-liquid extraction protocol utilizing a Soxhlet apparatus. The resulting concentrated miscella, visibly darkened by the accumulation of tannins, serves as the precursor substrate for the subsequent hydrolytic conversion to salicylic acid."
+                        },
+                        {
+                            img: "image_3de91f.jpg",
+                            title: "Chlorophyll Fluorescence",
+                            desc: "The radiative decay of isolated photosynthetic pigments was demonstrated through the ultraviolet excitation of a crude chlorophyll extract. Excited singlet-state electrons within the chlorophyll porphyrin rings undergo radiative relaxation, resulting in a characteristic red fluorescence (λem ≈ 670 nm) that manifests as a significant Stokes shift from the incident ultraviolet radiation (λex ≈ 395 nm)."
+                        }
+                    ]
+                },
+                methodology: {
+                    title: "Methodological Approach",
+                    subtitle: "Our scientific activity is built on these pillars:",
+                    items: [
+                        { icon: "microscope", title: "Experimental Biology", desc: "We analyze biological models to understand how and why cellular functions degrade over time." },
+                        { icon: "activity", title: "Microbiology of Aging", desc: "We investigate how the microbiome and its metabolites influence the host organism and its aging process." },
+                        { icon: "layers", title: "Translational Research", desc: "We apply basic research findings to design potential interventions for slowing down aging." },
+                        { icon: "book-open", title: "Dissemination", desc: "We present our data at professional conferences and publish in peer-reviewed journals." }
+                    ]
+                },
+                stats: {
+                    field: "Field",
+                    fieldValue: "Rejuvenation Biotechnology",
+                    type: "Status",
+                    typeValue: "Non-profit (z.s.)"
+                },
+                contact: {
+                    title: "Contact",
+                    addressLabel: "Headquarters:",
+                    address: "Hradec Králové",
+                    emailLabel: "Email:",
+                    detailsLabel: "Registration Details:",
+                    details: "ID No. (IČO): 24566608, Registered at the Regional Court in Hradec Králové, Section L, Insert 15480",
+                    inquiryLabel: "Research Subject / Inquiry",
+                    submit: "Submit Inquiry",
+                    footer: `© ${currentYear} Ziva Lab z.s. All rights reserved.`
+                }
+            }
+        };
+
+        // --- State Management ---
+        let currentLang = 'en';
+
+        // --- Initialization ---
+        document.addEventListener('DOMContentLoaded', () => {
+            detectLanguage();
+            renderContent();
+            setupEventListeners();
+            lucide.createIcons();
+        });
+
+        // --- Logic ---
+
+        function detectLanguage() {
+            const userLang = navigator.language || navigator.userLanguage;
+            if (userLang.startsWith('cs') || userLang.startsWith('sk')) {
+                currentLang = 'cs';
+            } else {
+                currentLang = 'en';
+            }
+            updateLangButtons();
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'cs' ? 'en' : 'cs';
+            updateLangButtons();
+            renderContent();
+        }
+
+        function updateLangButtons() {
+            const text = currentLang.toUpperCase();
+            document.getElementById('lang-toggle-desktop').textContent = text;
+            document.getElementById('lang-toggle-mobile').textContent = text;
+        }
+
+        // --- Modal Logic ---
+        function openModal(imgSrc, title) {
+            const modal = document.getElementById('image-modal');
+            const modalImg = document.getElementById('modal-image');
+            const modalCaption = document.getElementById('modal-caption');
+
+            modalImg.src = imgSrc;
+            modalCaption.textContent = title;
+
+            // Remove hidden to make it display: flex
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Short timeout to allow transition to run after display block applies
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modal.classList.add('opacity-100');
+            }, 10);
+
+            // Prevent body scrolling while modal is open
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('image-modal');
+
+            // Start fade out transition
+            modal.classList.remove('opacity-100');
+            modal.classList.add('opacity-0');
+
+            // Wait for transition to complete before hiding
+            setTimeout(() => {
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+                
+                // Restore body scrolling
+                document.body.style.overflow = '';
+            }, 300);
+        }
+
+        function renderContent() {
+            const t = content[currentLang];
+
+            // Update simple text elements
+            document.querySelectorAll('[data-key]').forEach(el => {
+                const keyPath = el.getAttribute('data-key').split('.');
+                let value = t;
+                for (const key of keyPath) {
+                    value = value ? value[key] : null;
+                }
+                if (value) el.textContent = value;
+            });
+
+            // Update Methodology Grid
+            const methGrid = document.getElementById('methodology-grid');
+            methGrid.innerHTML = t.methodology.items.map(item => `
+                <div class="group p-6 bg-white border border-slate-100 rounded-lg hover:border-teal-100 hover:shadow-lg transition-all duration-300">
+                    <div class="mb-6 inline-flex p-3 bg-slate-50 rounded-md group-hover:bg-teal-50 transition-colors">
+                        <i data-lucide="${item.icon}" class="w-8 h-8 text-teal-600"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-3 group-hover:text-teal-800 transition-colors">${item.title}</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">${item.desc}</p>
+                </div>
+            `).join('');
+
+            // Update Projects Grids (Added modal trigger on image container)
+            const renderProjects = (items, containerId) => {
+                const container = document.getElementById(containerId);
+                container.innerHTML = items.map(item => {
+                    const safeTitle = item.title.replace(/'/g, "&apos;").replace(/"/g, "&quot;");
+                    return `
+                    <div class="bg-slate-800 rounded-lg overflow-hidden border border-slate-700 hover:border-teal-500 transition-all duration-300 shadow-lg flex flex-col h-full">
+                        <div class="h-56 overflow-hidden relative group cursor-pointer" onclick="openModal('${item.img}', '${safeTitle}')">
+                            <img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-teal-900/0 group-hover:bg-teal-900/40 transition-colors duration-300 flex items-center justify-center">
+                                <i data-lucide="maximize-2" class="w-10 h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 transform scale-75 group-hover:scale-100"></i>
+                            </div>
+                        </div>
+                        <div class="p-6 flex-1">
+                            <h4 class="text-xl font-bold text-teal-50 mb-3 font-serif">${item.title}</h4>
+                            <p class="text-slate-300 text-sm leading-relaxed text-justify font-light">${item.desc}</p>
+                        </div>
+                    </div>
+                `}).join('');
+            };
+
+            renderProjects(t.projects.scienceItems, 'science-grid');
+            renderProjects(t.projects.eduItems, 'edu-grid');
+            
+            // Re-initialize icons for new content
+            lucide.createIcons();
+        }
+
+        function setupEventListeners() {
+            // Language Toggles
+            document.getElementById('lang-toggle-desktop').addEventListener('click', toggleLanguage);
+            document.getElementById('lang-toggle-mobile').addEventListener('click', toggleLanguage);
+
+            // Mobile Menu
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+            // Close menu on link click
+            menu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => menu.classList.add('hidden'));
+            });
+
+            // Modal Close Events
+            document.getElementById('close-modal-btn').addEventListener('click', closeModal);
+            
+            // Close modal when clicking on the dark backdrop
+            document.getElementById('image-modal').addEventListener('click', (e) => {
+                if (e.target.id === 'image-modal' || e.target.id === 'modal-caption') {
+                    closeModal();
+                }
+            });
+
+            // Close modal with Escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    const modal = document.getElementById('image-modal');
+                    if (!modal.classList.contains('hidden')) {
+                        closeModal();
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
